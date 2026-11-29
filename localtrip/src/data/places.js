@@ -1,0 +1,10 @@
+// LƯU Ý: tọa độ là xấp xỉ; tên, ảnh, thông tin cần xác minh trước khi công bố (verified:false).
+export const PLACES = [
+  { id: 'p1', name: 'Tượng đài Chiến thắng Phước Thành', category: 'culture', lat: 11.2905, lng: 106.7935, address: 'Phú Giáo, Bình Dương cũ', short: 'Công trình tưởng niệm gắn với lịch sử kháng chiến của vùng đất Phú Giáo.', tags: ['Lịch sử', 'Tưởng niệm'], minutes: 40, verified: false },
+  { id: 'p2', name: 'Khu vực cầu Sông Bé', category: 'culture', lat: 11.3235, lng: 106.8130, address: 'Ven sông Bé, Phú Giáo', short: 'Điểm dừng ngắm sông Bé và tìm hiểu vai trò của dòng sông với đời sống địa phương.', tags: ['Dòng sông', 'Cảnh quan'], minutes: 30, verified: false },
+  { id: 'p3', name: 'Vùng hồ Phước Hòa', category: 'nature', lat: 11.3790, lng: 106.8050, address: 'Phước Hòa, Phú Giáo', short: 'Mặt nước rộng và không gian xanh, phù hợp đi chậm, ngắm hoàng hôn.', tags: ['Hồ nước', 'Hoàng hôn'], minutes: 60, verified: false },
+  { id: 'p4', name: 'Vườn cao su mẫu', category: 'agri', lat: 11.3050, lng: 106.7600, address: 'Khu vực nông trường, Phú Giáo', short: 'Tìm hiểu nghề trồng và khai thác mủ cao su qua một buổi sáng sớm.', tags: ['Cao su', 'Trải nghiệm sáng sớm'], minutes: 90, verified: false },
+  { id: 'p5', name: 'Cơ sở nông nghiệp công nghệ cao', category: 'agri', lat: 11.2700, lng: 106.7750, address: 'Phú Giáo (cần xác minh cơ sở)', short: 'Tham quan mô hình canh tác ứng dụng công nghệ, nếu cơ sở tiếp nhận khách.', tags: ['Công nghệ cao', 'Nhà vườn'], minutes: 75, verified: false },
+  { id: 'p6', name: 'Quán ăn đặc sản địa phương', category: 'food', lat: 11.2960, lng: 106.7880, address: 'Thị trấn Phước Vĩnh (cần xác minh quán)', short: 'Bữa trưa với món quê, nguyên liệu từ vườn nhà và sản phẩm vùng.', tags: ['Món quê', 'Bữa trưa'], minutes: 60, verified: false },
+  { id: 'p7', name: 'Điểm bán sản phẩm nông sản địa phương', category: 'local', lat: 11.2850, lng: 106.7990, address: 'Phú Giáo (cần xác minh)', short: 'Mua nông sản và đặc sản mang về, nghe chuyện từ người làm ra chúng.', tags: ['Đặc sản', 'Quà địa phương'], minutes: 30, verified: false },
+];

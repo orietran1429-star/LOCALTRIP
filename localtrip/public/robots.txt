@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://localtrip.example.vn/sitemap.xml
