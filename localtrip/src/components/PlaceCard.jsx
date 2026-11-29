@@ -1,9 +1,11 @@
 import { catById } from '../data/categories.js';
 export default function PlaceCard({ place, added, onToggle }) {
   const c = catById(place.category);
+  const img = `${import.meta.env.BASE_URL}images/${place.id}.jpg`;
   return (
     <article className="card">
-      <div className="cover" style={{ '--c': c.color }} role="img" aria-label={`Ảnh minh họa ${place.name} (chưa có ảnh thật)`} />
+      <div className="cover" role="img" aria-label={`Ảnh ${place.name}`}
+        style={{ backgroundImage: `url(${img}), linear-gradient(135deg,${c.color},#2F4A32)`, backgroundSize: 'cover', backgroundPosition: 'center' }} />
       <div className="body">
         <span className="cat" style={{ color: c.color }}>{c.label}</span>
         <h3>{place.name}</h3>
